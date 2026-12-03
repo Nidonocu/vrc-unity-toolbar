@@ -19,7 +19,8 @@ Features:
 More functions may be added over time.
 
 ## Compatibility
-This package has been tested with `Unity 2022.3.22f` and the `VRChat SDK 3.10.1` and version `3.10.5`.
+This package has been tested with `Unity 6000.0.67f1` and the `VRChat SDK 3.11.0-beta.2`.
+Version `3.2.0` is the last version tested as compatible with `Unity 2022.3.22f` and the `VRChat SDK 3.10.6`, however newer versions should still work with this version of Unity and the older SDK at this time.
 
 It should function in projects both using and not using the *VRChat Creator Companion*.
 

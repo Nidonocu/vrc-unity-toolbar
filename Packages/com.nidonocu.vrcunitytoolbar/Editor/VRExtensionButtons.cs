@@ -315,7 +315,7 @@ namespace UnityToolbarExtender.Nidonocu
             }
             var backIDArray = settingsObject.FindProperty(nameof(VRExtensionButtonsSettings.BackIDsStack));
             EditorGUI.BeginDisabledGroup(backIDArray.arraySize == 0);
-            if (GUILayout.Button(new GUIContent(null, BackIcon, "Navigate to previous selection"), "Command"))
+            if (GUILayout.Button(new GUIContent(null, BackIcon, "Navigate to previous selection"), "CommandLeft"))
             {
                 NavigateBack();
             }
@@ -330,7 +330,7 @@ namespace UnityToolbarExtender.Nidonocu
             }
             var forwardIDArray = settingsObject.FindProperty(nameof(VRExtensionButtonsSettings.ForwardIDsStack));
             EditorGUI.BeginDisabledGroup(forwardIDArray.arraySize == 0);
-            if (GUILayout.Button(new GUIContent(null, ForwardIcon, "Navigate to next selection"), "Command"))
+            if (GUILayout.Button(new GUIContent(null, ForwardIcon, "Navigate to next selection"), "CommandRight"))
             {
                 NavigateForward();
             }
@@ -399,7 +399,7 @@ This dialog won't appear again in this project, sorry for the interruption!", "O
 
             var currentAutoSelectionMode = settingsObject.FindProperty(nameof(VRExtensionButtonsSettings.autoSelectOnPlay)).enumValueIndex;
 
-            GUILayout.Toggle(currentAutoSelectionMode == ((int)AutoSelectOnPlayMode.Avatar), new GUIContent(null, AvatarIcon, "Select the active avatar when entering play mode"), "Command");
+            GUILayout.Toggle(currentAutoSelectionMode == ((int)AutoSelectOnPlayMode.Avatar), new GUIContent(null, AvatarIcon, "Select the active avatar when entering play mode"), "CommandLeft");
             if (GUI.changed)
             {
                 if (currentAutoSelectionMode == ((int)AutoSelectOnPlayMode.Avatar))
@@ -426,7 +426,7 @@ This dialog won't appear again in this project, sorry for the interruption!", "O
 
             var currentAutoSelectionMode = settingsObject.FindProperty(nameof(VRExtensionButtonsSettings.autoSelectOnPlay)).enumValueIndex;
 
-            GUILayout.Toggle(currentAutoSelectionMode == ((int)AutoSelectOnPlayMode.GestureManager), new GUIContent(null, VRCMenuIcon, "Select the gesture manager control object when entering play mode"), "Command");
+            GUILayout.Toggle(currentAutoSelectionMode == ((int)AutoSelectOnPlayMode.GestureManager), new GUIContent(null, VRCMenuIcon, "Select the gesture manager control object when entering play mode"), "CommandRight");
             if (GUI.changed)
             {
                 if (currentAutoSelectionMode == ((int)AutoSelectOnPlayMode.GestureManager))

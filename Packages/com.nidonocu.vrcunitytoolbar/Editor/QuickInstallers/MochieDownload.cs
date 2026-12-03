@@ -13,7 +13,9 @@ using System.Threading.Tasks;
 using System.Xml;
 using UnityEditor;
 using UnityEngine;
+#if VRC_SDK_VRCSDK3
 using VRC.SDKBase.Editor;
+#endif
 
 namespace UnityToolbarExtender.Nidonocu.QuickInstallers
 {
@@ -100,11 +102,14 @@ namespace UnityToolbarExtender.Nidonocu.QuickInstallers
             if (!EditorApplication.isCompiling && !EditorApplication.isUpdating)
             {
                 EditorApplication.update -= WaitForEditorReady;
+#if VRC_SDK_VRCSDK3
                 VRCSdkControlPanel.OnSdkPanelEnable += VRCSdkControlPanel_OnSdkPanelEnable;
+#endif
                 Initialize();
             }
         }
 
+#if VRC_SDK_VRCSDK3
         private static void VRCSdkControlPanel_OnSdkPanelEnable(object sender, EventArgs e)
         {
             if (VRCSdkControlPanel.TryGetBuilder<IVRCSdkBuilderApi>(out var builder))
@@ -112,6 +117,7 @@ namespace UnityToolbarExtender.Nidonocu.QuickInstallers
                 builder.OnSdkBuildStart += Builder_OnSdkBuildStart;
             }
         }
+#endif
 
         private static void Builder_OnSdkBuildStart(object sender, object e)
         {

@@ -1,5 +1,10 @@
 # Change Log
 
+### 3.3.0 (Beta)
+* Added compatibility with Unity 6 and VRChat SDK 3.11.0-beta.2
+* Fixed issue when performing Unity version upgrade
+* Adjusted toolbar button visual style for better appearance on Unity 6
+
 ### 3.2.0
 * Adds the ability to delete specific child AnimationClips that are part of an Animation Controller asset.
 * Adds support for generating and storing AnimationClips in an Animation Controller Asset that are part of Sub-State-Machines.
