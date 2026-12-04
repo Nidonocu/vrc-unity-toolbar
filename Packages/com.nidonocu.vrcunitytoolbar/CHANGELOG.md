@@ -1,6 +1,6 @@
 # Change Log
 
-### 3.3.0 (Beta)
+### 3.3.0
 * Checked compatibility with Unity 6 and VRChat SDK 3.11.0-beta.2
 * Fixed issue when performing Unity version upgrade
 * Adjusted toolbar button visual style for better appearance on Unity 6
