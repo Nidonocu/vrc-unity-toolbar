@@ -2,7 +2,7 @@
 
 This package adds additional buttons to the Unity Editor's Toolbar and Menu bar that removes the need to perform various frequent actions done when building avatars and worlds in [VR Chat](https://vrchat.com/). 
 
-It also provides various automatic bulk functions via the Tools menu and quick installers and update management for some non-VCC packages, such as the Mochie Shader.
+It also provides various automatic bulk functions via the Tools menu and quick installers and update management for some non-VCC packages.
 
 Features:
 * **[Selection Navigation](#selection-navigation)**
@@ -237,7 +237,7 @@ This feature is useful if you need to, late in your project, change a setting on
 
 ### Quick Installers
 
-The Quick Installers menu lets you quickly install a number of other packages by other developers. Currently this is just the Hierarchy Icons Unity editor package, and the Mochie shader pack (free edition).
+The Quick Installers menu lets you quickly install a number of other packages by other developers. Currently this is just the Hierarchy Icons Unity editor package.
 
 #### Hierarchy Icons
 
@@ -249,14 +249,6 @@ Choose this option from the **Quick Installers** menu and the package will be au
 
 #### Mochie Shaders (Free)
 
-This is a nice pack of good shaders for world use offering a nice selection of features without heavily increasing the download size for your world or avatar.
+Previously a quick installer and automatic updater was provided for users of the [Mochie shader package](https://github.com/MochiesCode/Mochies-Unity-Shaders).
 
-![Mochie Package Automatic Update and Downloader](https://nidonocu.github.io/vrc-unity-toolbar/Mochie_Installer.png)
-
-As this shader pack is not distributed via the VCC or a manifest controlled repository, this tool will handle automatically checking the Shader pack's [GitHub Repo](https://github.com/MochiesCode/Mochies-Unity-Shaders) for updates and notify you when a new version is available. It will then automatically download the release's Unity Package and help you import the update.
-
-It can also be used to perform the initial install of the shader pack as well, all these options can be accessed from the **Quick Installers** menu.
-
-If you don't want automatic updates for the shader pack enabled, you can turn them off under **Edit** > **Project Settings** > **VRC Unity Toolbar** and checking **Don't check for Mochie Shader updates**.
-
-Automatic checks for updates will only occur by default if you have the shader pack installed. If you already have the shader pack installed after installing the 3.1.0 update, you will be prompted to do an update to record the current version to your settings file and ensure you are up to date.
+This feature has now been **removed**. An explanation can be accessed from the **Quick Installers** menu. It will be displayed automatically the first time after updating the toolbar if you used this feature in a previous version. 

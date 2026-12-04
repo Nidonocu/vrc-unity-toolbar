@@ -1,9 +1,10 @@
 # Change Log
 
 ### 3.3.0 (Beta)
-* Added compatibility with Unity 6 and VRChat SDK 3.11.0-beta.2
+* Checked compatibility with Unity 6 and VRChat SDK 3.11.0-beta.2
 * Fixed issue when performing Unity version upgrade
 * Adjusted toolbar button visual style for better appearance on Unity 6
+* Removed Mochie shader automatic updater and replaced with information screen
 
 ### 3.2.0
 * Adds the ability to delete specific child AnimationClips that are part of an Animation Controller asset.
